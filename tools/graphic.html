@@ -1,0 +1,44 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:DeedSerif;src:url(../fonts/fraunces-latin-400-normal.woff2)}
+@font-face{font-family:DeedSans;font-weight:400;src:url(../fonts/inter-latin-400-normal.woff2)}
+@font-face{font-family:DeedSans;font-weight:600;src:url(../fonts/inter-latin-600-normal.woff2)}
+@font-face{font-family:DeedSans;font-weight:700;src:url(../fonts/inter-latin-700-normal.woff2)}
+body{margin:0}
+</style></head><body>
+<script>
+// Beyond the Deed event graphic, same look as claude/btd-graphics.md (green, gold eyebrow, serif headline, gold pill, house logo).
+function wrap(c,t,maxW){const w=t.split(' ');const L=[];let l='';for(const x of w){const tt=l?l+' '+x:x;if(c.measureText(tt).width>maxW&&l){L.push(l);l=x}else l=tt}L.push(l);return L}
+function logo(c,x,y,h){const s=h/252;c.save();c.translate(x,y);c.scale(s,s);c.translate(-405,-108);
+ const st=(col,w,d)=>{c.strokeStyle=col;c.lineWidth=w;c.stroke(new Path2D(d))};
+ c.lineCap='round';st('#e2dccf',3,'M414 353H760');c.lineCap='square';
+ st('#9fae98',19,'M423 350V214l104-88');st('#b7a38d',19,'M546 142l30 25');st('#b7a38d',19,'M550 350V239l78-64 80 65v110');
+ c.fillStyle='#f2d9a6';c.fillRect(611,301,12,49);st('#9fae98',15,'M603 350v-57h28v57');
+ [[654,'#b38e42',1],[681,'#e2dccf',1],[706,'#9fae98',.7]].forEach(([px,col,sc])=>{c.save();c.translate(px,351);c.scale(sc,sc);c.fillStyle=col;c.beginPath();c.arc(0,-47,8,0,7);c.fill();c.beginPath();c.roundRect(-9,-36,18,36,9);c.fill();c.restore()});
+ c.restore()}
+function star(x,cx,cy,R,r){x.beginPath();for(let i=0;i<10;i++){const a=-Math.PI/2+i*Math.PI/5,rr=i%2?r:R;x.lineTo(cx+rr*Math.cos(a),cy+rr*Math.sin(a))}x.closePath();x.fill()}
+function motif(x,o,W,H,V){
+ const bx=V?W*.5:W*.8;
+ if(o.motif==='candles'){const by=V?H*.33:H*.55,gap=V?62:58;for(let i=0;i<9;i++){const cx=bx+(i-4)*gap,top=by-(i===4?150:110);x.fillStyle='#e2dccf';x.fillRect(cx-9,top,18,by-top);x.fillStyle='#e1c169';x.beginPath();x.ellipse(cx,top-20,10,20,0,0,7);x.fill()}x.fillStyle='#b38e42';x.fillRect(bx-4*gap-30,by,8*gap+60,16)}
+ if(o.motif==='glass'){const by=V?H*.3:H*.5;x.strokeStyle='#e1c169';x.lineWidth=8;[-60,60].forEach(dx=>{x.save();x.translate(bx+dx,by);x.rotate(dx<0?-.12:.12);x.beginPath();x.moveTo(-50,-120);x.quadraticCurveTo(-55,10,0,20);x.quadraticCurveTo(55,10,50,-120);x.stroke();x.beginPath();x.moveTo(0,20);x.lineTo(0,130);x.moveTo(-45,130);x.lineTo(45,130);x.stroke();x.fillStyle='rgba(179,142,66,.55)';x.beginPath();x.moveTo(-50,-60);x.quadraticCurveTo(-52,12,0,20);x.quadraticCurveTo(52,12,50,-60);x.closePath();x.fill();x.restore()})}
+ if(o.motif==='tree'){const top=V?H*.12:H*.2,h=V?360:420,w=V?150:180;x.fillStyle='#e1c169';star(x,bx,top,34,14);
+  x.fillStyle='rgba(159,174,152,.92)';for(let i=0;i<3;i++){const ty=top+30+i*h*.22,tw=w*(.55+i*.25),th=h*.36;x.beginPath();x.moveTo(bx,ty);x.lineTo(bx-tw,ty+th);x.lineTo(bx+tw,ty+th);x.closePath();x.fill()}
+  const base=top+30+2*h*.22+h*.36;x.fillStyle='#b7a38d';x.fillRect(bx-20,base,40,44);
+  x.fillStyle='#e1c169';[[-.35,.42],[.3,.5],[-.1,.62],[.5,.8],[-.55,.84],[.05,.3],[-.25,.92],[.25,.95]].forEach(([fx,fy])=>{x.beginPath();x.arc(bx+fx*w,top+30+fy*(base-top-30),9,0,7);x.fill()})}
+ if(o.motif==='rings'){/* default */}
+}
+function makeG(o,W,H){const V=H>W;const c=document.createElement('canvas');c.width=W;c.height=H;const x=c.getContext('2d');
+ x.fillStyle='#062e27';x.fillRect(0,0,W,H);
+ const g=x.createRadialGradient(W*.85,H*.2,10,W*.85,H*.2,W*.7);g.addColorStop(0,'rgba(225,193,105,.18)');g.addColorStop(1,'rgba(225,193,105,0)');x.fillStyle=g;x.fillRect(0,0,W,H);
+ x.strokeStyle='rgba(225,193,105,.22)';x.lineWidth=2;for(let i=1;i<6;i++){x.beginPath();x.arc(V?W*.8:W*.86,V?H*.22:H*.3,i*(V?70:90),0,7);x.stroke()}
+ motif(x,o,W,H,V);
+ const P=V?90:110;const maxW=V?W-2*P:W*.58;
+ let y=V?H*.44:P+40;
+ x.fillStyle='#e1c169';x.font='600 26px DeedSans';x.letterSpacing='3.6px';x.fillText(o.eyebrow.toUpperCase(),P,y);x.letterSpacing='0px';
+ y+=30;const hs=V?118:92;x.font=`400 ${hs}px DeedSerif`;x.fillStyle='#ffffff';x.letterSpacing=(-hs*.02)+'px';for(const l of wrap(x,o.h,maxW)){y+=hs*1.02;x.fillText(l,P,y)}x.letterSpacing='0px';
+ y+=40;x.font='700 30px DeedSans';const pw=x.measureText(o.pill).width+64;const pg=x.createLinearGradient(P,0,P+pw,0);pg.addColorStop(0,'#d6b657');pg.addColorStop(.48,'#cfad54');pg.addColorStop(1,'#a08445');x.fillStyle=pg;x.beginPath();x.roundRect(P,y,pw,64,32);x.fill();x.fillStyle='#101713';x.fillText(o.pill,P+32,y+43);
+ y+=64+50;x.font='400 31px DeedSans';x.fillStyle='#e6e3d4';for(const l of wrap(x,o.sub,maxW)){x.fillText(l,P,y);y+=44}
+ const ly=H-P-84;logo(x,P,ly,84);x.font='600 24px DeedSans';x.fillStyle='#e2dccf';x.letterSpacing='3px';x.fillText('BEYOND THE DEED',P+135,ly+40);x.letterSpacing='0px';x.font='400 22px DeedSans';x.fillStyle='#e1c169';x.fillText('beyondthedeed.com · Book direct',P+135,ly+74);
+ return c}
+window.render=async function(o,W,H){await document.fonts.load('400 40px DeedSerif');await document.fonts.load('600 20px DeedSans');await document.fonts.load('700 20px DeedSans');await document.fonts.load('400 20px DeedSans');return makeG(o,W,H).toDataURL('image/jpeg',.86)}
+</script></body></html>
