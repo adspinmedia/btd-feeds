@@ -2,35 +2,285 @@
   "feed": "vernon",
   "title": "Events near Mountain Creek & Vernon, NJ",
   "page": "https://beyondthedeed.com/vernon-nj-events/",
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "checked": [
-    {"name": "Mountain Creek event calendar", "url": "https://www.mountaincreek.com/activities-events/event-calendar/", "date": "2026-12-04"},
-    {"name": "Mountain Creek Mountain Report (no opening date yet, all closed, updated Dec 1)", "url": "https://mountaincreek.com/skiing-riding/mountain-report/snow-overview", "date": "2026-12-04"},
-    {"name": "Vernon Township calendar", "url": "https://www.vernontwp.com/index.php/calendar", "date": "2026-12-04"},
-    {"name": "Crystal Springs Resort events", "url": "https://www.crystalgolfresort.com/things-to-do/events-holidays", "date": "2026-11-28"},
-    {"name": "Heaven Hill Farm", "url": "https://www.heavenhillfarm.com/", "date": "2026-11-21"}
+    {
+      "name": "Mountain Creek event calendar",
+      "url": "https://www.mountaincreek.com/activities-events/event-calendar/",
+      "date": "2026-12-05"
+    },
+    {
+      "name": "Mountain Creek Mountain Report (no opening date yet, all closed, updated Dec 1)",
+      "url": "https://mountaincreek.com/skiing-riding/mountain-report/snow-overview",
+      "date": "2026-12-05"
+    },
+    {
+      "name": "Vernon Township calendar",
+      "url": "https://www.vernontwp.com/index.php/calendar",
+      "date": "2026-12-05"
+    },
+    {
+      "name": "Crystal Springs Resort events",
+      "url": "https://www.crystalgolfresort.com/things-to-do/events-holidays",
+      "date": "2026-12-05"
+    },
+    {
+      "name": "Heaven Hill Farm",
+      "url": "https://www.heavenhillfarm.com/",
+      "date": "2026-12-05"
+    }
   ],
   "events": [
-    {"id": "quiet-time-with-santa-2026", "start": "2026-12-04T17:00:00-05:00", "end": "2026-12-04T18:00:00-05:00", "when": "Fri, Dec 4, 5–6 PM", "title": "Quiet Time with Santa", "where": "Vernon Senior Center, 21 Church St (rear entrance)", "about": "A calm, low-key visit with Santa hosted by Vernon Township.", "ours": "A short drive from both of our Vernon condos.", "url": "https://www.vernontwp.com/index.php/blog/quiet-time-with-santa-1", "source": "Vernon Township", "image": "img/quiet-time-with-santa-dec-4-1600x900.jpg", "imageTall": "img/quiet-time-with-santa-dec-4-1080x1920.jpg", "alt": "Quiet Time with Santa, Friday December 4, 5 to 6 PM, Vernon Senior Center, Vernon Township NJ"},
-    {"id": "ski-opening-2026", "start": "2026-12-01", "end": "2026-12-31", "dateless": true, "sort": "2026-12-06", "when": "December (date not announced yet)", "title": "Ski season opening at Mountain Creek", "where": "Mountain Creek, Vernon Peak", "about": "Last season the resort opened December 6, its earliest opening on record. Watch the Mountain Report for this year's date.", "ours": "Our Appalachia condo is steps from the ski-in/ski-out access.", "url": "https://mountaincreek.com/skiing-riding/mountain-report/snow-overview", "source": "Mountain Creek", "image": "https://beyondthedeed.com/wp-content/uploads/sites/16/2026/11/btd-ski-season-mountain-creek-1600x900-1.jpg", "alt": "Ski season at Mountain Creek, Vernon NJ"},
-    {"id": "menorah-lighting-2026", "start": "2026-12-07T19:00:00-05:00", "end": "2026-12-07T20:00:00-05:00", "when": "Mon, Dec 7, 7 PM", "title": "Menorah Lighting", "where": "Vernon Fire House, Route 515", "about": "Vernon Township's 5th annual menorah lighting.", "ours": "A short drive from both of our Vernon condos.", "url": "https://www.vernontwp.com/index.php/blog/menorah-lighting-1", "source": "Vernon Township", "image": "img/menorah-lighting-dec-7-1600x900.jpg", "imageTall": "img/menorah-lighting-dec-7-1080x1920.jpg", "alt": "Vernon Township Menorah Lighting, Monday December 7 at 7 PM, Vernon Fire House on Route 515"},
-    {"id": "holiday-spectacular-2026", "start": "2026-12-12", "end": "2026-12-12", "allDay": true, "when": "Sat, Dec 12", "title": "Crystal Springs Holiday Spectacular", "where": "Minerals Hotel, Crystal Springs Resort", "about": "Live acts headlined by Christopher Kale Jones, with a buffet and holiday drinks.", "ours": "Our Minerals condo is inside the Minerals Hotel.", "url": "https://www.crystalgolfresort.com/things-to-do/events-holidays", "source": "Crystal Springs Resort", "image": "https://beyondthedeed.com/wp-content/uploads/sites/16/2026/11/btd-holiday-spectacular-dec-12-1600x900-1.jpg", "alt": "Crystal Springs Holiday Spectacular at the Minerals Hotel, December 12"},
-    {"id": "christmas-dining-2026", "start": "2026-12-24", "end": "2026-12-25", "allDay": true, "when": "Dec 24 and 25", "title": "Christmas Eve and Christmas Day dining", "where": "Grand Cascades Lodge and Minerals Hotel", "about": "Holiday dining and activities at Crystal Springs Resort.", "ours": "Our Minerals condo is inside the Minerals Hotel.", "url": "https://www.crystalgolfresort.com/things-to-do/events-holidays", "source": "Crystal Springs Resort"},
-    {"id": "nye-mountain-creek-2026", "start": "2026-12-31", "end": "2027-01-01", "allDay": true, "when": "Thu, Dec 31", "title": "NYE Kids Bash and New Year's Eve Party", "where": "Mountain Creek", "about": "A New Year's Eve party for kids and the resort's annual New Year's Eve Party.", "ours": "Steps from our Appalachia condo, so nobody has to drive home.", "url": "https://mountaincreek.com/2026/11/04/nye-party-2026/", "source": "Mountain Creek", "image": "https://beyondthedeed.com/wp-content/uploads/sites/16/2026/11/btd-new-years-eve-mountain-creek-1600x900-1.jpg", "alt": "New Year's Eve at Mountain Creek, December 31"},
-    {"id": "nye-crystal-springs-2026", "start": "2026-12-31", "end": "2027-01-01", "allDay": true, "when": "Thu, Dec 31", "title": "New Year's Eve celebrations and dinners", "where": "Grand Cascades Lodge and Minerals Hotel", "about": "New Year's Eve dining at Crystal Springs Resort.", "ours": "Our Minerals condo is inside the Minerals Hotel.", "url": "https://www.crystalgolfresort.com/things-to-do/events-holidays", "source": "Crystal Springs Resort"},
-    {"id": "yeti-2027", "start": "2027-01-30", "end": "2027-01-30", "allDay": true, "when": "Sat, Jan 30", "title": "Yeti or Not Snowshoe Invasion", "where": "Mountain Creek", "about": "The annual snowshoe race. Registration is open.", "ours": "Steps from our Appalachia condo.", "url": "https://mountaincreek.com/2026/10/07/snowshoe-invasion-2026/", "source": "Mountain Creek", "image": "https://beyondthedeed.com/wp-content/uploads/sites/16/2026/11/btd-yeti-snowshoe-jan-30-1600x900-1.jpg", "alt": "Yeti or Not Snowshoe Invasion at Mountain Creek, January 30"},
-    {"id": "taft-2027", "start": "2027-02-03", "end": "2027-02-03", "allDay": true, "when": "Wed, Feb 3", "title": "Tell A Friend Tour", "where": "Mountain Creek", "about": "The Tell A Friend Tour returns to Mountain Creek.", "ours": "Steps from our Appalachia condo.", "url": "https://mountaincreek.com/2026/10/07/taft-2027/", "source": "Mountain Creek"},
-    {"id": "firefighters-race-2027", "start": "2027-02-05", "end": "2027-02-05", "allDay": true, "when": "Fri, Feb 5", "title": "Annual Firefighters Race", "where": "Mountain Creek", "about": "The annual firefighters race on the slopes.", "ours": "Steps from our Appalachia condo.", "url": "https://mountaincreek.com/2026/10/07/firefighters-race-2027/", "source": "Mountain Creek"},
-    {"id": "valentines-2027", "start": "2027-02-14", "end": "2027-02-14", "allDay": true, "when": "Sun, Feb 14", "title": "Valentine's Day dining", "where": "Crystal Springs Resort", "about": "Valentine's dining with wine from the resort's cellar.", "ours": "Our Minerals condo is inside the Minerals Hotel.", "url": "https://www.crystalgolfresort.com/things-to-do/events-holidays", "source": "Crystal Springs Resort"},
-    {"id": "beyond-the-boundaries-2027", "start": "2027-02-20", "end": "2027-02-21", "allDay": true, "when": "Feb 20 and 21", "title": "Beyond the Boundaries", "where": "Mountain Creek", "about": "More details coming from the resort.", "ours": "Steps from our Appalachia condo.", "url": "https://mountaincreek.com/2026/10/07/beyond-the-boundaries-2027/", "source": "Mountain Creek"},
-    {"id": "karen-wiebel-2027", "start": "2027-02-27", "end": "2027-02-27", "allDay": true, "when": "Sat, Feb 27", "title": "40th Karen Wiebel Memorial Race", "where": "Mountain Creek", "about": "The 40th anniversary of the Karen Wiebel race. More details coming from the resort.", "ours": "Steps from our Appalachia condo.", "url": "https://mountaincreek.com/2026/10/07/karen-wiebel-race-2027/", "source": "Mountain Creek"},
-    {"id": "eggstravaganza-2027", "start": "2027-03-26", "end": "2027-03-27", "allDay": true, "when": "Mar 26 and 27", "title": "EGGstravaganza", "where": "Heaven Hill Farm, Vernon", "about": "Heaven Hill Farm's spring egg-hunt weekend (more dates in April).", "ours": "A short drive from both of our Vernon condos.", "url": "https://www.heavenhillfarm.com/", "source": "Heaven Hill Farm"},
-    {"id": "easter-2027", "start": "2027-03-28", "end": "2027-03-28", "allDay": true, "when": "Sun, Mar 28", "title": "Easter brunch and dinner", "where": "Crystal Springs Resort", "about": "Easter dining with an egg hunt and the Easter Bunny for kids.", "ours": "Our Minerals condo is inside the Minerals Hotel.", "url": "https://www.crystalgolfresort.com/things-to-do/events-holidays", "source": "Crystal Springs Resort"},
-    {"id": "nj-wine-food-festival-2027", "start": "2027-04-30", "end": "2027-05-02", "allDay": true, "when": "Apr 30 – May 2", "title": "New Jersey Wine & Food Festival", "where": "Crystal Springs Resort", "about": "A weekend of wine and food at Crystal Springs Resort.", "ours": "Our Minerals condo is inside the Minerals Hotel. Book early for this weekend.", "url": "https://www.crystalgolfresort.com/things-to-do/events-holidays", "source": "Crystal Springs Resort", "image": "img/nj-wine-food-festival-2027-1600x900.jpg", "imageTall": "img/nj-wine-food-festival-2027-1080x1920.jpg", "alt": "New Jersey Wine and Food Festival at Crystal Springs Resort, April 30 to May 2, 2027"}
+    {
+      "id": "quiet-time-with-santa-2026",
+      "start": "2026-12-04T17:00:00-05:00",
+      "end": "2026-12-04T18:00:00-05:00",
+      "when": "Fri, Dec 4, 5–6 PM",
+      "title": "Quiet Time with Santa",
+      "where": "Vernon Senior Center, 21 Church St (rear entrance)",
+      "about": "A calm, low-key visit with Santa hosted by Vernon Township.",
+      "ours": "A short drive from both of our Vernon condos.",
+      "url": "https://www.vernontwp.com/index.php/blog/quiet-time-with-santa-1",
+      "source": "Vernon Township",
+      "image": "img/quiet-time-with-santa-dec-4-1600x900.jpg",
+      "imageTall": "img/quiet-time-with-santa-dec-4-1080x1920.jpg",
+      "alt": "Quiet Time with Santa, Friday December 4, 5 to 6 PM, Vernon Senior Center, Vernon Township NJ"
+    },
+    {
+      "id": "ski-opening-2026",
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "dateless": true,
+      "sort": "2026-12-06",
+      "when": "December (date not announced yet)",
+      "title": "Ski season opening at Mountain Creek",
+      "where": "Mountain Creek, Vernon Peak",
+      "about": "Last season the resort opened December 6, its earliest opening on record. Watch the Mountain Report for this year's date.",
+      "ours": "Our Appalachia condo is steps from the ski-in/ski-out access.",
+      "url": "https://mountaincreek.com/skiing-riding/mountain-report/snow-overview",
+      "source": "Mountain Creek",
+      "image": "https://beyondthedeed.com/wp-content/uploads/sites/16/2026/11/btd-ski-season-mountain-creek-1600x900-1.jpg",
+      "alt": "Ski season at Mountain Creek, Vernon NJ"
+    },
+    {
+      "id": "menorah-lighting-2026",
+      "start": "2026-12-07T19:00:00-05:00",
+      "end": "2026-12-07T20:00:00-05:00",
+      "when": "Mon, Dec 7, 7 PM",
+      "title": "Menorah Lighting",
+      "where": "Vernon Fire House, Route 515",
+      "about": "Vernon Township's 5th annual menorah lighting.",
+      "ours": "A short drive from both of our Vernon condos.",
+      "url": "https://www.vernontwp.com/index.php/blog/menorah-lighting-1",
+      "source": "Vernon Township",
+      "image": "img/menorah-lighting-dec-7-1600x900.jpg",
+      "imageTall": "img/menorah-lighting-dec-7-1080x1920.jpg",
+      "alt": "Vernon Township Menorah Lighting, Monday December 7 at 7 PM, Vernon Fire House on Route 515"
+    },
+    {
+      "id": "holiday-spectacular-2026",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "allDay": true,
+      "when": "Sat, Dec 12",
+      "title": "Crystal Springs Holiday Spectacular",
+      "where": "Minerals Hotel, Crystal Springs Resort",
+      "about": "Live acts headlined by Christopher Kale Jones, with a buffet and holiday drinks.",
+      "ours": "Our Minerals condo is inside the Minerals Hotel.",
+      "url": "https://www.crystalgolfresort.com/things-to-do/events-holidays",
+      "source": "Crystal Springs Resort",
+      "image": "https://beyondthedeed.com/wp-content/uploads/sites/16/2026/11/btd-holiday-spectacular-dec-12-1600x900-1.jpg",
+      "alt": "Crystal Springs Holiday Spectacular at the Minerals Hotel, December 12"
+    },
+    {
+      "id": "christmas-dining-2026",
+      "start": "2026-12-24",
+      "end": "2026-12-25",
+      "allDay": true,
+      "when": "Dec 24 and 25",
+      "title": "Christmas Eve and Christmas Day dining",
+      "where": "Grand Cascades Lodge and Minerals Hotel",
+      "about": "Holiday dining and activities at Crystal Springs Resort.",
+      "ours": "Our Minerals condo is inside the Minerals Hotel.",
+      "url": "https://www.crystalgolfresort.com/things-to-do/events-holidays",
+      "source": "Crystal Springs Resort"
+    },
+    {
+      "id": "nye-mountain-creek-2026",
+      "start": "2026-12-31",
+      "end": "2027-01-01",
+      "allDay": true,
+      "when": "Thu, Dec 31",
+      "title": "NYE Kids Bash and New Year's Eve Party",
+      "where": "Mountain Creek",
+      "about": "A New Year's Eve party for kids and the resort's annual New Year's Eve Party.",
+      "ours": "Steps from our Appalachia condo, so nobody has to drive home.",
+      "url": "https://mountaincreek.com/2026/11/04/nye-party-2026/",
+      "source": "Mountain Creek",
+      "image": "https://beyondthedeed.com/wp-content/uploads/sites/16/2026/11/btd-new-years-eve-mountain-creek-1600x900-1.jpg",
+      "alt": "New Year's Eve at Mountain Creek, December 31"
+    },
+    {
+      "id": "nye-crystal-springs-2026",
+      "start": "2026-12-31",
+      "end": "2027-01-01",
+      "allDay": true,
+      "when": "Thu, Dec 31",
+      "title": "New Year's Eve celebrations and dinners",
+      "where": "Grand Cascades Lodge and Minerals Hotel",
+      "about": "New Year's Eve dining at Crystal Springs Resort.",
+      "ours": "Our Minerals condo is inside the Minerals Hotel.",
+      "url": "https://www.crystalgolfresort.com/things-to-do/events-holidays",
+      "source": "Crystal Springs Resort"
+    },
+    {
+      "id": "yeti-2027",
+      "start": "2027-01-30",
+      "end": "2027-01-30",
+      "allDay": true,
+      "when": "Sat, Jan 30",
+      "title": "Yeti or Not Snowshoe Invasion",
+      "where": "Mountain Creek",
+      "about": "The annual snowshoe race. Registration is open.",
+      "ours": "Steps from our Appalachia condo.",
+      "url": "https://mountaincreek.com/2026/10/07/snowshoe-invasion-2026/",
+      "source": "Mountain Creek",
+      "image": "https://beyondthedeed.com/wp-content/uploads/sites/16/2026/11/btd-yeti-snowshoe-jan-30-1600x900-1.jpg",
+      "alt": "Yeti or Not Snowshoe Invasion at Mountain Creek, January 30"
+    },
+    {
+      "id": "taft-2027",
+      "start": "2027-02-03",
+      "end": "2027-02-03",
+      "allDay": true,
+      "when": "Wed, Feb 3",
+      "title": "Tell A Friend Tour",
+      "where": "Mountain Creek",
+      "about": "The Tell A Friend Tour returns to Mountain Creek.",
+      "ours": "Steps from our Appalachia condo.",
+      "url": "https://mountaincreek.com/2026/10/07/taft-2027/",
+      "source": "Mountain Creek"
+    },
+    {
+      "id": "firefighters-race-2027",
+      "start": "2027-02-05",
+      "end": "2027-02-05",
+      "allDay": true,
+      "when": "Fri, Feb 5",
+      "title": "Annual Firefighters Race",
+      "where": "Mountain Creek",
+      "about": "The annual firefighters race on the slopes.",
+      "ours": "Steps from our Appalachia condo.",
+      "url": "https://mountaincreek.com/2026/10/07/firefighters-race-2027/",
+      "source": "Mountain Creek"
+    },
+    {
+      "id": "valentines-2027",
+      "start": "2027-02-14",
+      "end": "2027-02-14",
+      "allDay": true,
+      "when": "Sun, Feb 14",
+      "title": "Valentine's Day dining",
+      "where": "Crystal Springs Resort",
+      "about": "Valentine's dining with wine from the resort's cellar.",
+      "ours": "Our Minerals condo is inside the Minerals Hotel.",
+      "url": "https://www.crystalgolfresort.com/things-to-do/events-holidays",
+      "source": "Crystal Springs Resort"
+    },
+    {
+      "id": "beyond-the-boundaries-2027",
+      "start": "2027-02-20",
+      "end": "2027-02-21",
+      "allDay": true,
+      "when": "Feb 20 and 21",
+      "title": "Beyond the Boundaries",
+      "where": "Mountain Creek",
+      "about": "More details coming from the resort.",
+      "ours": "Steps from our Appalachia condo.",
+      "url": "https://mountaincreek.com/2026/10/07/beyond-the-boundaries-2027/",
+      "source": "Mountain Creek"
+    },
+    {
+      "id": "karen-wiebel-2027",
+      "start": "2027-02-27",
+      "end": "2027-02-27",
+      "allDay": true,
+      "when": "Sat, Feb 27",
+      "title": "40th Karen Wiebel Memorial Race",
+      "where": "Mountain Creek",
+      "about": "The 40th anniversary of the Karen Wiebel race. More details coming from the resort.",
+      "ours": "Steps from our Appalachia condo.",
+      "url": "https://mountaincreek.com/2026/10/07/karen-wiebel-race-2027/",
+      "source": "Mountain Creek"
+    },
+    {
+      "id": "eggstravaganza-2027",
+      "start": "2027-03-26",
+      "end": "2027-03-27",
+      "allDay": true,
+      "when": "Mar 26 and 27",
+      "title": "EGGstravaganza",
+      "where": "Heaven Hill Farm, Vernon",
+      "about": "Heaven Hill Farm's spring egg-hunt weekend (more dates in April).",
+      "ours": "A short drive from both of our Vernon condos.",
+      "url": "https://www.heavenhillfarm.com/",
+      "source": "Heaven Hill Farm"
+    },
+    {
+      "id": "easter-2027",
+      "start": "2027-03-28",
+      "end": "2027-03-28",
+      "allDay": true,
+      "when": "Sun, Mar 28",
+      "title": "Easter brunch and dinner",
+      "where": "Crystal Springs Resort",
+      "about": "Easter dining with an egg hunt and the Easter Bunny for kids.",
+      "ours": "Our Minerals condo is inside the Minerals Hotel.",
+      "url": "https://www.crystalgolfresort.com/things-to-do/events-holidays",
+      "source": "Crystal Springs Resort"
+    },
+    {
+      "id": "nj-wine-food-festival-2027",
+      "start": "2027-04-30",
+      "end": "2027-05-02",
+      "allDay": true,
+      "when": "Apr 30 – May 2",
+      "title": "New Jersey Wine & Food Festival",
+      "where": "Crystal Springs Resort",
+      "about": "A weekend of wine and food at Crystal Springs Resort.",
+      "ours": "Our Minerals condo is inside the Minerals Hotel. Book early for this weekend.",
+      "url": "https://www.crystalgolfresort.com/things-to-do/events-holidays",
+      "source": "Crystal Springs Resort",
+      "image": "img/nj-wine-food-festival-2027-1600x900.jpg",
+      "imageTall": "img/nj-wine-food-festival-2027-1080x1920.jpg",
+      "alt": "New Jersey Wine and Food Festival at Crystal Springs Resort, April 30 to May 2, 2027"
+    },
+    {
+      "id": "mothers-day-2027",
+      "start": "2027-05-09",
+      "end": "2027-05-09",
+      "allDay": true,
+      "when": "Sun, May 9",
+      "title": "Mother's Day brunch",
+      "where": "Crystal Springs Resort",
+      "about": "Brunch with carving and seafood stations, hot and cold buffets and desserts.",
+      "ours": "Our Minerals condo is inside the Minerals Hotel, so make it a weekend.",
+      "url": "https://www.crystalgolfresort.com/things-to-do/events-holidays",
+      "source": "Crystal Springs Resort"
+    }
   ],
   "evergreenSlides": [
-    {"image": "https://beyondthedeed.com/wp-content/uploads/sites/16/2026/11/btd-wineries-cider-vernon-1600x900-1.jpg", "alt": "Wineries and orchards near Vernon NJ"},
-    {"image": "https://beyondthedeed.com/wp-content/uploads/sites/16/2026/11/btd-minerals-sports-club-1600x900-1.jpg", "alt": "Minerals Sports Club at Crystal Springs Resort"},
-    {"image": "https://beyondthedeed.com/wp-content/uploads/sites/16/2026/11/btd-book-direct-vernon-1600x900-1.jpg", "alt": "Book direct: Beyond the Deed condos in Vernon NJ"}
+    {
+      "image": "https://beyondthedeed.com/wp-content/uploads/sites/16/2026/11/btd-wineries-cider-vernon-1600x900-1.jpg",
+      "alt": "Wineries and orchards near Vernon NJ"
+    },
+    {
+      "image": "https://beyondthedeed.com/wp-content/uploads/sites/16/2026/11/btd-minerals-sports-club-1600x900-1.jpg",
+      "alt": "Minerals Sports Club at Crystal Springs Resort"
+    },
+    {
+      "image": "https://beyondthedeed.com/wp-content/uploads/sites/16/2026/11/btd-book-direct-vernon-1600x900-1.jpg",
+      "alt": "Book direct: Beyond the Deed condos in Vernon NJ"
+    }
   ]
 }
