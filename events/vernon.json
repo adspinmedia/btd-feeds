@@ -2,7 +2,7 @@
   "feed": "vernon",
   "title": "Events near Mountain Creek & Vernon, NJ",
   "page": "https://beyondthedeed.com/vernon-nj-events/",
-  "updated": "2026-12-12",
+  "updated": "2026-12-16",
   "checked": [
     {
       "name": "Mountain Creek event calendar",
@@ -59,8 +59,9 @@
       "ours": "Our Appalachia condo is steps from the ski-in/ski-out access.",
       "url": "https://mountaincreek.com/skiing-riding/mountain-report/snow-overview",
       "source": "Mountain Creek",
-      "image": "https://beyondthedeed.com/wp-content/uploads/sites/16/2026/11/btd-ski-season-mountain-creek-1600x900-1.jpg",
-      "alt": "Ski season at Mountain Creek, Vernon NJ"
+      "image": "https://beyondthedeed.com/wp-content/uploads/sites/16/2026/12/btd-ski-season-mountain-creek-v2-1600x900-1.jpg",
+      "alt": "Ski season at Mountain Creek, Vernon NJ",
+      "imageTall": "https://beyondthedeed.com/wp-content/uploads/sites/16/2026/12/btd-ski-season-mountain-creek-v2-1080x1920-1.jpg"
     },
     {
       "id": "menorah-lighting-2026",
@@ -117,8 +118,9 @@
       "ours": "Steps from our Appalachia condo, so nobody has to drive home.",
       "url": "https://mountaincreek.com/2026/11/04/nye-party-2026/",
       "source": "Mountain Creek",
-      "image": "https://beyondthedeed.com/wp-content/uploads/sites/16/2026/11/btd-new-years-eve-mountain-creek-1600x900-1.jpg",
-      "alt": "New Year's Eve at Mountain Creek, December 31"
+      "image": "https://beyondthedeed.com/wp-content/uploads/sites/16/2026/12/btd-new-years-eve-mountain-creek-v2-1600x900-1.jpg",
+      "alt": "New Year's Eve at Mountain Creek, December 31",
+      "imageTall": "https://beyondthedeed.com/wp-content/uploads/sites/16/2026/12/btd-new-years-eve-mountain-creek-v2-1080x1920-1.jpg"
     },
     {
       "id": "nye-crystal-springs-2026",
@@ -271,7 +273,7 @@
   ],
   "evergreenSlides": [
     {
-      "image": "https://beyondthedeed.com/wp-content/uploads/sites/16/2026/11/btd-wineries-cider-vernon-1600x900-1.jpg",
+      "image": "https://beyondthedeed.com/wp-content/uploads/sites/16/2026/12/btd-wineries-cider-vernon-v2-1600x900-1.jpg",
       "alt": "Wineries and orchards near Vernon NJ"
     },
     {
@@ -279,7 +281,7 @@
       "alt": "Minerals Sports Club at Crystal Springs Resort"
     },
     {
-      "image": "https://beyondthedeed.com/wp-content/uploads/sites/16/2026/11/btd-book-direct-vernon-1600x900-1.jpg",
+      "image": "https://beyondthedeed.com/wp-content/uploads/sites/16/2026/12/btd-book-direct-vernon-v2-1600x900-1.jpg",
       "alt": "Book direct: Beyond the Deed condos in Vernon NJ"
     }
   ]
