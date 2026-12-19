@@ -2,27 +2,27 @@
   "feed": "vernon",
   "title": "Events near Mountain Creek & Vernon, NJ",
   "page": "https://beyondthedeed.com/vernon-nj-events/",
-  "updated": "2026-12-16",
+  "updated": "2026-12-19",
   "checked": [
     {
       "name": "Mountain Creek event calendar",
       "url": "https://www.mountaincreek.com/activities-events/event-calendar/",
-      "date": "2026-12-12"
+      "date": "2026-12-19"
     },
     {
-      "name": "Mountain Creek Mountain Report (no opening date yet, all closed, updated Dec 1)",
+      "name": "Mountain Creek Mountain Report (snowmaking since Dec 17, opening day not announced)",
       "url": "https://mountaincreek.com/skiing-riding/mountain-report/snow-overview",
-      "date": "2026-12-12"
+      "date": "2026-12-19"
     },
     {
       "name": "Vernon Township calendar",
       "url": "https://www.vernontwp.com/index.php/calendar",
-      "date": "2026-12-12"
+      "date": "2026-12-19"
     },
     {
       "name": "Crystal Springs Resort events",
       "url": "https://www.crystalgolfresort.com/things-to-do/events-holidays",
-      "date": "2026-12-12"
+      "date": "2026-12-19"
     },
     {
       "name": "Heaven Hill Farm",
@@ -49,13 +49,13 @@
     {
       "id": "ski-opening-2026",
       "start": "2026-12-01",
-      "end": "2026-12-31",
+      "end": "2027-01-31",
       "dateless": true,
       "sort": "2026-12-06",
-      "when": "December (date not announced yet)",
+      "when": "Coming soon (snowmaking started Dec 17)",
       "title": "Ski season opening at Mountain Creek",
       "where": "Mountain Creek, Vernon Peak",
-      "about": "Last season the resort opened December 6, its earliest opening on record. Watch the Mountain Report for this year's date.",
+      "about": "Mountain Creek fired up the snow guns on December 17 and hasn't announced opening day yet. Watch the Mountain Report for the date.",
       "ours": "Our Appalachia condo is steps from the ski-in/ski-out access.",
       "url": "https://mountaincreek.com/skiing-riding/mountain-report/snow-overview",
       "source": "Mountain Creek",
